@@ -1,0 +1,6 @@
+UTC: 2026-12-05T21:12:47+00:00
+$ work/bin/kind load docker-image go-stream-service:1.0.0 --name stream-lab-20261206
+
+Image: "go-stream-service:1.0.0" with ID "sha256:4c2116e450506c9ce5bf4a898d1033511e324262272c01cec5d6cc278ef6beda" not yet present on node "stream-lab-20261206-control-plane", loading...
+
+Exit code: 0

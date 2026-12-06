@@ -1,0 +1,45 @@
+UTC: 2026-12-05T21:23:54+00:00
+$ bash outputs/go-stream-kubernetes/scripts/load.sh 500 300 steady500
+
+[2026-12-05 21:23:58,160] b87ebbf44a19/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-05 21:23:58,162] b87ebbf44a19/INFO/locust.main: No run time limit set, use CTRL+C to interrupt
+[2026-12-05 21:23:58,164] b87ebbf44a19/INFO/locust.runners: Ramping to 100 users at a rate of 100.00 per second
+[2026-12-05 21:23:58,183] b87ebbf44a19/INFO/locust.runners: All users spawned: {"Device": 100} (100 total users)
+
+MEASURED RESULT
+{
+  "start_utc": "2026-12-05T21:24:08.204193+00:00",
+  "end_utc": "2026-12-05T21:29:08.215789+00:00",
+  "target_rps": 500.0,
+  "users": 100,
+  "duration_seconds": 300.00072609400013,
+  "warmup_seconds": 10,
+  "requests": 138655,
+  "failures": 0,
+  "rps": 462.18221470755645,
+  "successful_rps": 462.18221470755645,
+  "success_percent": 100.0,
+  "avg_ms": 51.99976599964157,
+  "p50_ms": 23,
+  "p95_ms": 190,
+  "p99_ms": 430,
+  "max_ms": 1692.4907510001503,
+  "probe_success_percent": 99.0
+}
+[2026-12-05 21:29:08,300] b87ebbf44a19/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     POST /metrics                                                                 138655     0(0.00%) |     51       0    1692     23 |  462.18        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                    138655     0(0.00%) |     51       0    1692     23 |  462.18        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     POST /metrics                                                                          23     36     52     68    120    190    300    430   1300   1692   1692 138655
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                             23     36     52     68    120    190    300    430   1300   1692   1692 138655
+
+Evidence: work/stream/evidence/steady500.log and work/stream/evidence/steady500.json
+
+Exit code: 0

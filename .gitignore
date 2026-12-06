@@ -1,0 +1,7 @@
+.state/
+source.bundle
+__pycache__/
+*.pyc
+.DS_Store
+отчет.pdf
+презентация.pdf

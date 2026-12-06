@@ -1,0 +1,42 @@
+UTC: 2026-12-05T21:11:53+00:00
+$ work/bin/helm upgrade --install prometheus prometheus-community/prometheus --version 31.0.2 --namespace monitoring -f outputs/go-stream-kubernetes/monitoring/prometheus-values.yaml --wait --timeout 5m
+
+Release "prometheus" does not exist. Installing it now.
+I1206 00:11:55.165813   80138 warnings.go:110] "Warning: spec.SessionAffinity is ignored for headless services"
+NAME: prometheus
+LAST DEPLOYED: Sun Dec  6 00:11:54 2026
+NAMESPACE: monitoring
+STATUS: deployed
+REVISION: 1
+TEST SUITE: None
+NOTES:
+The Prometheus server can be accessed via port 80 on the following DNS name from within your cluster:
+prometheus-server.monitoring.svc.cluster.local
+
+
+Get the Prometheus server URL by running these commands in the same shell:
+  export POD_NAME=$(kubectl get pods --namespace monitoring -l "app.kubernetes.io/name=prometheus,app.kubernetes.io/instance=prometheus" -o jsonpath="{.items[0].metadata.name}")
+  kubectl --namespace monitoring port-forward $POD_NAME 9090
+#################################################################################
+######   WARNING: Persistence is disabled!!! You will lose your data when   #####
+######            the Server pod is terminated.                             #####
+#################################################################################
+
+Prometheus alertmanager can be accessed via port 9093 on the following DNS name from within your cluster:
+prometheus-alertmanager.monitoring.svc.cluster.local
+
+
+Get the Alertmanager URL by running these commands in the same shell:
+  export POD_NAME=$(kubectl get pods --namespace monitoring -l "app.kubernetes.io/name=alertmanager,app.kubernetes.io/instance=prometheus" -o jsonpath="{.items[0].metadata.name}")
+  kubectl --namespace monitoring port-forward $POD_NAME 9093
+#################################################################################
+######   WARNING: Persistence is disabled!!! You will lose your data when   #####
+######            the Alertmanager pod is terminated.                       #####
+#################################################################################
+
+
+
+For more information on running Prometheus, visit:
+https://prometheus.io/
+
+Exit code: 0

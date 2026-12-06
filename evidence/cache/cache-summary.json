@@ -1,0 +1,122 @@
+{
+  "utc": "2026-12-05T21:22:39.000979+00:00",
+  "device": "demo",
+  "revision": 52,
+  "concurrency": 50,
+  "threads": 4,
+  "duration_per_run": "10s",
+  "sequence": "ABBA ABBA ABBA",
+  "rows": [
+    {
+      "run": 1,
+      "cache": false,
+      "avg_ms": 18.12,
+      "p99_ms": 157.03,
+      "requests": 37797,
+      "errors": 0,
+      "rps": 3749.35
+    },
+    {
+      "run": 2,
+      "cache": true,
+      "avg_ms": 15.59,
+      "p99_ms": 177.78,
+      "requests": 61830,
+      "errors": 0,
+      "rps": 6147.45
+    },
+    {
+      "run": 3,
+      "cache": true,
+      "avg_ms": 18.93,
+      "p99_ms": 288.01,
+      "requests": 48957,
+      "errors": 0,
+      "rps": 4680.41
+    },
+    {
+      "run": 4,
+      "cache": false,
+      "avg_ms": 25.43,
+      "p99_ms": 241.81,
+      "requests": 36751,
+      "errors": 0,
+      "rps": 3655.19
+    },
+    {
+      "run": 5,
+      "cache": false,
+      "avg_ms": 13.37,
+      "p99_ms": 70.56,
+      "requests": 46082,
+      "errors": 0,
+      "rps": 4563.86
+    },
+    {
+      "run": 6,
+      "cache": true,
+      "avg_ms": 11.01,
+      "p99_ms": 80.31,
+      "requests": 65379,
+      "errors": 0,
+      "rps": 6516.52
+    },
+    {
+      "run": 7,
+      "cache": true,
+      "avg_ms": 14.03,
+      "p99_ms": 182.82,
+      "requests": 64195,
+      "errors": 0,
+      "rps": 6377.37
+    },
+    {
+      "run": 8,
+      "cache": false,
+      "avg_ms": 25.69,
+      "p99_ms": 252.24,
+      "requests": 30625,
+      "errors": 0,
+      "rps": 3038.9
+    },
+    {
+      "run": 9,
+      "cache": false,
+      "avg_ms": 55.4,
+      "p99_ms": 528.33,
+      "requests": 17504,
+      "errors": 0,
+      "rps": 1702.63
+    },
+    {
+      "run": 10,
+      "cache": true,
+      "avg_ms": 13.23,
+      "p99_ms": 114.19,
+      "requests": 58437,
+      "errors": 0,
+      "rps": 5829.21
+    },
+    {
+      "run": 11,
+      "cache": true,
+      "avg_ms": 17.01,
+      "p99_ms": 132.56,
+      "requests": 48981,
+      "errors": 0,
+      "rps": 4886.2
+    },
+    {
+      "run": 12,
+      "cache": false,
+      "avg_ms": 58.74,
+      "p99_ms": 519.39,
+      "requests": 21089,
+      "errors": 0,
+      "rps": 2087.59
+    }
+  ],
+  "median_cache_off_ms": 25.560000000000002,
+  "median_cache_on_ms": 14.809999999999999,
+  "latency_reduction_percent": 42.05790297339595
+}

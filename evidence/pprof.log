@@ -1,0 +1,26 @@
+UTC: 2026-12-05T21:25:00+00:00
+$ go tool pprof -top -nodecount=12 work/stream/evidence/cpu.pprof
+
+File: stream-service
+Build ID: 7be2eb4bf8609b052dc546bb1607891ffe3ba670
+Type: cpu
+Time: 2026-12-06 00:24:05 MSK
+Duration: 30s, Total samples = 4520ms (15.07%)
+Showing nodes accounting for 2040ms, 45.13% of 4520ms total
+Dropped 306 nodes (cum <= 22.60ms)
+Showing top 12 nodes out of 238
+      flat  flat%   sum%        cum   cum%
+     960ms 21.24% 21.24%      960ms 21.24%  internal/runtime/syscall/linux.Syscall6
+     350ms  7.74% 28.98%      350ms  7.74%  runtime.futex
+     120ms  2.65% 31.64%      120ms  2.65%  encoding/json/internal/jsonwire.ConsumeSimpleString
+     120ms  2.65% 34.29%      120ms  2.65%  internal/strconv.readFloat
+      80ms  1.77% 36.06%       80ms  1.77%  encoding/json/internal/jsonwire.ConsumeNumberResumable
+      70ms  1.55% 37.61%       70ms  1.55%  encoding/json/jsontext.(*decoderState).reset
+      60ms  1.33% 38.94%      220ms  4.87%  encoding/json/jsontext.(*decoderState).consumeNumber
+      60ms  1.33% 40.27%      200ms  4.42%  encoding/json/v2.makeStructArshaler.func2
+      60ms  1.33% 41.59%       60ms  1.33%  runtime.memclrNoHeapPointers
+      60ms  1.33% 42.92%       60ms  1.33%  runtime.memmove
+      50ms  1.11% 44.03%      100ms  2.21%  bufio.(*Reader).ReadSlice
+      50ms  1.11% 45.13%       50ms  1.11%  encoding/json/v2.makeString
+
+Exit code: 0

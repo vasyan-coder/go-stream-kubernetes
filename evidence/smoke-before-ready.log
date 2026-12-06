@@ -1,0 +1,10 @@
+UTC: 2026-12-05T21:15:50+00:00
+$ python3 outputs/go-stream-kubernetes/tests/smoke.py
+
+Traceback (most recent call last):
+  File "<project>/outputs/go-stream-kubernetes/tests/smoke.py", line 11, in <module>
+    assert status==201,(status,body)
+           ^^^^^^^^^^^
+AssertionError: (503, '<html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n')
+
+Exit code: 1

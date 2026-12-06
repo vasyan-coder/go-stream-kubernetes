@@ -1,0 +1,22 @@
+UTC: 2026-12-05T21:18:16+00:00
+$ work/stream/bin/kubectl -n monitoring get deployment,pods,svc
+
+NAME                                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/grafana                         1/1     1            1           6m22s
+deployment.apps/prometheus-kube-state-metrics   1/1     1            1           6m21s
+deployment.apps/prometheus-server               1/1     1            1           6m21s
+
+NAME                                                READY   STATUS    RESTARTS   AGE
+pod/grafana-67c95b7946-wj4tq                        1/1     Running   0          6m22s
+pod/prometheus-alertmanager-0                       2/2     Running   0          6m21s
+pod/prometheus-kube-state-metrics-d8996b68f-nr96x   1/1     Running   0          6m21s
+pod/prometheus-server-5cd44d4969-vr4t6              2/2     Running   0          6m21s
+
+NAME                                       TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+service/grafana                            ClusterIP   10.96.163.98    <none>        80/TCP     6m22s
+service/prometheus-alertmanager            ClusterIP   10.96.83.160    <none>        9093/TCP   6m21s
+service/prometheus-alertmanager-headless   ClusterIP   None            <none>        9093/TCP   6m21s
+service/prometheus-kube-state-metrics      ClusterIP   10.96.201.70    <none>        8080/TCP   6m21s
+service/prometheus-server                  ClusterIP   10.96.224.226   <none>        80/TCP     6m21s
+
+Exit code: 0

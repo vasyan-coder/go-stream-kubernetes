@@ -1,0 +1,12 @@
+UTC: 2026-12-05T21:23:47+00:00
+$ python3 outputs/go-stream-kubernetes/tests/summarize.py work/stream/evidence/evaluation.json
+
+Events: 10000; seed: 42; window: 50; threshold: > 2 sigma
+Evaluated: 9950; warmup excluded: 50
+Forecast accuracy (all evaluated events): 95.0955%
+False positive rate: 1.8171%
+Precision: 54.1451%; recall: 100.0000%
+Confusion matrix: {"true_positive": 209, "false_positive": 177, "true_negative": 9564, "false_negative": 0}
+Forecast MAE: {"cpu": 2.3814501508926367, "rps": 23.81450150892641}
+
+Exit code: 0

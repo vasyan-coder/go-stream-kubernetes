@@ -1,0 +1,13 @@
+UTC: 2026-12-05T21:55:22+00:00
+$ python3 outputs/go-stream-kubernetes/tests/summarize.py work/stream/evidence/steady500verified.json
+
+Target: 500 RPS; users: 200; duration: 300.004 s
+Requests: 147906; failures: 0
+Successful throughput: 493.014 RPS
+Latency, ms: avg=15.652, p50=3, p95=41, p99=250
+Successful requests: 100.000%
+1 Hz probes: 298/300; availability: 99.333%
+UTC start: 2026-12-05T21:47:06.914833+00:00
+UTC end:   2026-12-05T21:52:06.918644+00:00
+
+Exit code: 0

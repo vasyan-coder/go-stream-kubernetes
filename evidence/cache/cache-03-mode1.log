@@ -1,0 +1,14 @@
+$ docker run --rm --network kind go-microservice-wrk:4.2.0 -t4 -c50 -d10s --latency http://stream-lab-20261206-control-plane/analyze?device_id=demo&cache=1
+Running 10s test @ http://stream-lab-20261206-control-plane/analyze?device_id=demo&cache=1
+  4 threads and 50 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    18.93ms   43.51ms 467.54ms   95.78%
+    Req/Sec     1.22k   633.72     3.17k    60.30%
+  Latency Distribution
+     50%    7.67ms
+     75%   17.08ms
+     90%   33.91ms
+     99%  288.01ms
+  48957 requests in 10.46s, 16.53MB read
+Requests/sec:   4680.41
+Transfer/sec:      1.58MB

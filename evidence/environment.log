@@ -1,0 +1,27 @@
+$ go version
+go version go1.27.2 darwin/arm64
+
+$ docker version --format Client={{.Client.Version}} Server={{.Server.Version}}
+Client=28.4.0 Server=28.4.0
+
+$ work/bin/kind version
+kind v0.33.0 go1.26.7 darwin/arm64
+
+$ work/stream/bin/kubectl version --client
+Client Version: v1.34.0
+Kustomize Version: v5.7.1
+
+$ work/bin/helm version --short
+v3.19.2+g8766e71
+
+$ work/stream/venv/bin/locust --version
+locust 2.48.0 from <project>/work/stream/venv/lib/python3.12/site-packages/locust (Python 3.12.16)
+
+$ sysctl -n machdep.cpu.brand_string hw.ncpu hw.memsize
+Apple M1
+8
+17179869184
+
+$ docker image inspect go-stream-service:1.0.0 --format Image={{.RepoTags}} Size={{.Size}} bytes Architecture={{.Architecture}}
+Image=[go-stream-service:1.0.0] Size=5074762 bytes Architecture=arm64
+

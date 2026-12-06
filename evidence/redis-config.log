@@ -1,0 +1,11 @@
+UTC: 2026-12-05T21:16:08+00:00
+$ work/stream/bin/kubectl -n stream-lab exec deploy/redis-master -- redis-cli CONFIG GET maxmemory maxmemory-policy appendonly
+
+maxmemory-policy
+volatile-lru
+maxmemory
+67108864
+appendonly
+no
+
+Exit code: 0

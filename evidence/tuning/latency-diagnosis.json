@@ -1,0 +1,591 @@
+{
+  "start": "2026-12-05T21:24:08.204193+00:00",
+  "end": "2026-12-05T21:29:08.215789+00:00",
+  "metrics": {
+    "handler_avg_ms": {
+      "query": "1000*sum(increase(stream_http_request_duration_seconds_sum{method=\"POST\",route=\"/metrics\"}[5m]))/sum(increase(stream_http_request_duration_seconds_count{method=\"POST\",route=\"/metrics\"}[5m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1796506148.216,
+                "1.441342772423324"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "handler_p95_ms": {
+      "query": "1000*histogram_quantile(.95,sum by (le)(increase(stream_http_request_duration_seconds_bucket{method=\"POST\",route=\"/metrics\"}[5m])))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1796506148.216,
+                "4.298481907415378"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "cpu_mean_cores": {
+      "query": "sum by (namespace,container)(rate(container_cpu_usage_seconds_total{container!=\"\",namespace=~\"stream-lab|ingress-nginx|monitoring\"}[5m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "container": "alertmanager-configmap-reload",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "0.0029390893458780105"
+              ]
+            },
+            {
+              "metric": {
+                "container": "controller",
+                "namespace": "ingress-nginx"
+              },
+              "value": [
+                1796506148.216,
+                "0.16059967616580312"
+              ]
+            },
+            {
+              "metric": {
+                "container": "grafana",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "0.06696759488032515"
+              ]
+            },
+            {
+              "metric": {
+                "container": "kube-state-metrics",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "0.004320581306952023"
+              ]
+            },
+            {
+              "metric": {
+                "container": "prometheus-server",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "0.04797812832438797"
+              ]
+            },
+            {
+              "metric": {
+                "container": "prometheus-server-configmap-reload",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "0.000637511192201781"
+              ]
+            },
+            {
+              "metric": {
+                "container": "redis",
+                "namespace": "stream-lab"
+              },
+              "value": [
+                1796506148.216,
+                "0.11930693113225897"
+              ]
+            },
+            {
+              "metric": {
+                "container": "alertmanager",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "0.005347802783749019"
+              ]
+            },
+            {
+              "metric": {
+                "container": "app",
+                "namespace": "stream-lab"
+              },
+              "value": [
+                1796506148.216,
+                "0.3492598598108573"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "cpu_throttled_seconds": {
+      "query": "sum by (namespace,container)(increase(container_cpu_cfs_throttled_seconds_total{container!=\"\",namespace=~\"stream-lab|ingress-nginx|monitoring\"}[5m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "container": "controller",
+                "namespace": "ingress-nginx"
+              },
+              "value": [
+                1796506148.216,
+                "0.178062392055268"
+              ]
+            },
+            {
+              "metric": {
+                "container": "grafana",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "34.07259066960836"
+              ]
+            },
+            {
+              "metric": {
+                "container": "kube-state-metrics",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "0.13207551672297238"
+              ]
+            },
+            {
+              "metric": {
+                "container": "prometheus-server",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "0.1969349358102642"
+              ]
+            },
+            {
+              "metric": {
+                "container": "prometheus-server-configmap-reload",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "0.22524656631696371"
+              ]
+            },
+            {
+              "metric": {
+                "container": "redis",
+                "namespace": "stream-lab"
+              },
+              "value": [
+                1796506148.216,
+                "0.23753689404201742"
+              ]
+            },
+            {
+              "metric": {
+                "container": "alertmanager",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "4.850801394420873"
+              ]
+            },
+            {
+              "metric": {
+                "container": "app",
+                "namespace": "stream-lab"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "cpu_throttled_period_percent": {
+      "query": "100*sum by (namespace,container)(increase(container_cpu_cfs_throttled_periods_total{container!=\"\",namespace=~\"stream-lab|ingress-nginx|monitoring\"}[5m]))/sum by (namespace,container)(increase(container_cpu_cfs_periods_total{container!=\"\",namespace=~\"stream-lab|ingress-nginx|monitoring\"}[5m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "container": "controller",
+                "namespace": "ingress-nginx"
+              },
+              "value": [
+                1796506148.216,
+                "0.10948905109489052"
+              ]
+            },
+            {
+              "metric": {
+                "container": "grafana",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "9.013035381750464"
+              ]
+            },
+            {
+              "metric": {
+                "container": "kube-state-metrics",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "0.1680672268907563"
+              ]
+            },
+            {
+              "metric": {
+                "container": "prometheus-server",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "0.6976744186046512"
+              ]
+            },
+            {
+              "metric": {
+                "container": "prometheus-server-configmap-reload",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "3.361344537815126"
+              ]
+            },
+            {
+              "metric": {
+                "container": "redis",
+                "namespace": "stream-lab"
+              },
+              "value": [
+                1796506148.216,
+                "0.20569077819677753"
+              ]
+            },
+            {
+              "metric": {
+                "container": "alertmanager",
+                "namespace": "monitoring"
+              },
+              "value": [
+                1796506148.216,
+                "4.533333333333332"
+              ]
+            },
+            {
+              "metric": {
+                "container": "app",
+                "namespace": "stream-lab"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "network_dropped": {
+      "query": "sum by(namespace,pod)(increase(container_network_receive_packets_dropped_total{namespace=~\"stream-lab|ingress-nginx\"}[5m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "namespace": "stream-lab",
+                "pod": "redis-master-7cffff78fc-9v8zf"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            },
+            {
+              "metric": {
+                "namespace": "ingress-nginx",
+                "pod": "ingress-nginx-controller-7c755494dd-w7djp"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            },
+            {
+              "metric": {
+                "namespace": "stream-lab",
+                "pod": "go-stream-service-6bf9cff5b8-6xgwt"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            },
+            {
+              "metric": {
+                "namespace": "stream-lab",
+                "pod": "go-stream-service-6bf9cff5b8-mpjbh"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            },
+            {
+              "metric": {
+                "namespace": "stream-lab",
+                "pod": "go-stream-service-6bf9cff5b8-gr9kd"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            },
+            {
+              "metric": {
+                "namespace": "stream-lab",
+                "pod": "go-stream-service-6bf9cff5b8-mw2bs"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "network_errors": {
+      "query": "sum by(namespace,pod)(increase(container_network_receive_errors_total{namespace=~\"stream-lab|ingress-nginx\"}[5m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "namespace": "stream-lab",
+                "pod": "redis-master-7cffff78fc-9v8zf"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            },
+            {
+              "metric": {
+                "namespace": "ingress-nginx",
+                "pod": "ingress-nginx-controller-7c755494dd-w7djp"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            },
+            {
+              "metric": {
+                "namespace": "stream-lab",
+                "pod": "go-stream-service-6bf9cff5b8-6xgwt"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            },
+            {
+              "metric": {
+                "namespace": "stream-lab",
+                "pod": "go-stream-service-6bf9cff5b8-mpjbh"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            },
+            {
+              "metric": {
+                "namespace": "stream-lab",
+                "pod": "go-stream-service-6bf9cff5b8-gr9kd"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            },
+            {
+              "metric": {
+                "namespace": "stream-lab",
+                "pod": "go-stream-service-6bf9cff5b8-mw2bs"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "memory_failcnt": {
+      "query": "sum by(namespace,container)(increase(container_memory_failcnt{namespace=~\"stream-lab|ingress-nginx\",container!=\"\"}[5m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "container": "controller",
+                "namespace": "ingress-nginx"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            },
+            {
+              "metric": {
+                "container": "redis",
+                "namespace": "stream-lab"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            },
+            {
+              "metric": {
+                "container": "app",
+                "namespace": "stream-lab"
+              },
+              "value": [
+                1796506148.216,
+                "0"
+              ]
+            }
+          ]
+        },
+        "infos": [
+          "PromQL info: metric might not be a counter, name does not end in _total/_sum/_count/_bucket: \"container_memory_failcnt\" (1:38)"
+        ]
+      }
+    },
+    "node_memory_capacity": {
+      "query": "machine_memory_bytes",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "__name__": "machine_memory_bytes",
+                "beta_kubernetes_io_arch": "arm64",
+                "beta_kubernetes_io_os": "linux",
+                "boot_id": "1e64dbbd-0db4-48c3-b3d8-e27348db1ea3",
+                "ingress_ready": "true",
+                "instance": "stream-lab-20261206-control-plane",
+                "job": "kubernetes-nodes-cadvisor",
+                "kubernetes_io_arch": "arm64",
+                "kubernetes_io_hostname": "stream-lab-20261206-control-plane",
+                "kubernetes_io_os": "linux",
+                "machine_id": "9605ea05da1b4b6b9fffe5db492c94da",
+                "metrics_path": "/metrics/cadvisor",
+                "system_uuid": "9605ea05da1b4b6b9fffe5db492c94da"
+              },
+              "value": [
+                1796506148.216,
+                "8218316800"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "node_working_set": {
+      "query": "container_memory_working_set_bytes{id=\"/\"}",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "__name__": "container_memory_working_set_bytes",
+                "beta_kubernetes_io_arch": "arm64",
+                "beta_kubernetes_io_os": "linux",
+                "id": "/",
+                "ingress_ready": "true",
+                "instance": "stream-lab-20261206-control-plane",
+                "job": "kubernetes-nodes-cadvisor",
+                "kubernetes_io_arch": "arm64",
+                "kubernetes_io_hostname": "stream-lab-20261206-control-plane",
+                "kubernetes_io_os": "linux",
+                "metrics_path": "/metrics/cadvisor"
+              },
+              "value": [
+                1796506148.216,
+                "2430980096"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "node_cpu_used": {
+      "query": "sum(rate(container_cpu_usage_seconds_total{id=\"/\"}[5m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1796506148.216,
+                "1.1334214475261655"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+fullnameOverride: grafana
+replicas: 1
+persistence:
+  enabled: false
+initChownData:
+  enabled: false
+adminUser: student
+adminPassword: stream-local-only
+resources:
+  requests: {cpu: 100m, memory: 192Mi}
+  limits: {cpu: 500m, memory: 512Mi}
+grafana.ini:
+  analytics:
+    reporting_enabled: false
+    check_for_updates: false
+    check_for_plugin_updates: false
+  auth.anonymous:
+    enabled: true
+    org_role: Viewer
+  users:
+    default_theme: light
+  dashboards:
+    min_refresh_interval: 5s
+datasources:
+  datasources.yaml:
+    apiVersion: 1
+    datasources:
+      - name: Prometheus
+        uid: prometheus
+        type: prometheus
+        access: proxy
+        url: http://prometheus-server.monitoring.svc:80
+        isDefault: true
+        editable: false
+        jsonData:
+          timeInterval: 5s
+dashboardProviders:
+  providers.yaml:
+    apiVersion: 1
+    providers:
+      - name: default
+        orgId: 1
+        folder: "Stream service"
+        type: file
+        disableDeletion: false
+        allowUiUpdates: false
+        updateIntervalSeconds: 15
+        options:
+          path: /var/lib/grafana/dashboards/default
+dashboardsConfigMaps:
+  default: stream-dashboards

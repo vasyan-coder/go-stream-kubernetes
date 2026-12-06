@@ -1,0 +1,62 @@
+[
+  {
+    "id": 3624496023674880,
+    "uid": "stream-traffic",
+    "orgId": 1,
+    "title": "01 · Трафик и задержки",
+    "uri": "db/01-c2b7-trafik-i-zaderzhki",
+    "url": "/d/stream-traffic/01-c2b7-trafik-i-zaderzhki",
+    "slug": "",
+    "type": "dash-db",
+    "tags": [
+      "stream-lab"
+    ],
+    "isStarred": false,
+    "folderId": 3624495650430976,
+    "folderUid": "cg6e66wt0y4n4d",
+    "folderTitle": "Stream service",
+    "folderUrl": "/dashboards/f/cg6e66wt0y4n4d/stream-service",
+    "sortMeta": 0,
+    "isDeleted": false
+  },
+  {
+    "id": 3624495713296384,
+    "uid": "stream-anomalies",
+    "orgId": 1,
+    "title": "02 · Аномалии и очередь",
+    "uri": "db/02-c2b7-anomalii-i-ochered",
+    "url": "/d/stream-anomalies/02-c2b7-anomalii-i-ochered",
+    "slug": "",
+    "type": "dash-db",
+    "tags": [
+      "stream-lab"
+    ],
+    "isStarred": false,
+    "folderId": 3624495650430976,
+    "folderUid": "cg6e66wt0y4n4d",
+    "folderTitle": "Stream service",
+    "folderUrl": "/dashboards/f/cg6e66wt0y4n4d/stream-service",
+    "sortMeta": 0,
+    "isDeleted": false
+  },
+  {
+    "id": 3624495977537536,
+    "uid": "stream-scaling",
+    "orgId": 1,
+    "title": "03 · Масштабирование и ресурсы",
+    "uri": "db/03-c2b7-masshtabirovanie-i-resursy",
+    "url": "/d/stream-scaling/03-c2b7-masshtabirovanie-i-resursy",
+    "slug": "",
+    "type": "dash-db",
+    "tags": [
+      "stream-lab"
+    ],
+    "isStarred": false,
+    "folderId": 3624495650430976,
+    "folderUid": "cg6e66wt0y4n4d",
+    "folderTitle": "Stream service",
+    "folderUrl": "/dashboards/f/cg6e66wt0y4n4d/stream-service",
+    "sortMeta": 0,
+    "isDeleted": false
+  }
+]

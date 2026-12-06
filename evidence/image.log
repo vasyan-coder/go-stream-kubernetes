@@ -1,0 +1,4 @@
+$ docker image inspect go-stream-service:1.0.0 --format 'Image={{.RepoTags}} Size={{.Size}} bytes Architecture={{.Architecture}}'
+
+Image=[go-stream-service:1.0.0] Size=5074762 bytes Architecture=arm64
+

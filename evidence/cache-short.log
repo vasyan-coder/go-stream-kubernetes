@@ -1,0 +1,9 @@
+UTC: 2026-12-05T21:31:30+00:00
+$ python3 outputs/go-stream-kubernetes/tests/summarize.py work/stream/evidence/cache/cache-summary.json --compact
+
+ABBA x 3; wrk -t4 -c50 -d10s; device=demo; revision=52
+Median average latency, cache off: 25.56 ms
+Median average latency, cache on:  14.81 ms
+Latency reduction: 42.06%
+
+Exit code: 0

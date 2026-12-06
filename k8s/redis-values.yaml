@@ -1,0 +1,32 @@
+architecture: standalone
+fullnameOverride: redis
+image:
+  registry: registry-1.docker.io
+  repository: bitnami/redis
+  digest: sha256:13874a0f153d1c0b36e9ddd14dfdb4d9828cf5d0d9d62fc7c3ba659928dc3058
+auth:
+  enabled: false
+commonConfiguration: |-
+  maxmemory 64mb
+  maxmemory-policy volatile-lru
+  appendonly no
+  save ""
+master:
+  kind: Deployment
+  updateStrategy:
+    type: Recreate
+  persistence:
+    enabled: false
+  resources:
+    requests:
+      cpu: 100m
+      memory: 96Mi
+    limits:
+      cpu: "1"
+      memory: 192Mi
+replica:
+  replicaCount: 0
+metrics:
+  enabled: false
+networkPolicy:
+  enabled: false

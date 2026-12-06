@@ -1,0 +1,33 @@
+{
+  "events": 10000,
+  "seed": 42,
+  "spike_probability": 0.02,
+  "window_size": 50,
+  "threshold_sigma": 2,
+  "warmup_excluded": 50,
+  "evaluated": 9950,
+  "evaluated_normal": 9741,
+  "evaluated_spikes": 209,
+  "prediction_score_definition": "All events after 50-event warmup; forecast uses previous 50 events only. Correct iff |CPU forecast-actual| \u003c= 5 percentage points AND |RPS forecast-actual| \u003c= max(20, 0.10*actual RPS). Normal-only score is supplementary.",
+  "prediction_joint_accuracy_percent_all": 95.09547738693468,
+  "prediction_joint_accuracy_percent_normal": 97.13581767785648,
+  "prediction_mae_all": {
+    "cpu": 2.3814501508926367,
+    "rps": 23.81450150892641
+  },
+  "prediction_mape_percent_all": {
+    "cpu": 4.559697923167684,
+    "rps": 4.559697923167684
+  },
+  "confusion_matrix": {
+    "true_positive": 209,
+    "false_positive": 177,
+    "true_negative": 9564,
+    "false_negative": 0
+  },
+  "false_positive_rate_percent": 1.8170619032953494,
+  "precision_percent": 54.145077720207254,
+  "recall_percent": 100,
+  "detection_accuracy_percent": 98.22110552763819,
+  "prediction_gt70_and_fpr_lt10": true
+}

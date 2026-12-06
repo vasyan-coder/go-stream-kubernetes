@@ -1,0 +1,39 @@
+UTC: 2026-12-05T21:16:02+00:00
+$ python3 outputs/go-stream-kubernetes/tests/smoke.py
+
+POST /metrics: 51 normal events, HTTP 201
+POST /metrics: anomalous event, HTTP 201
+{
+  "device_id": "demo",
+  "revision": 52,
+  "assessment": {
+    "previous_count": 50,
+    "warmup": false,
+    "forecast": {
+      "cpu": 40,
+      "rps": 400
+    },
+    "stddev": {
+      "cpu": 1.4142135623730947,
+      "rps": 14.142135623730947
+    },
+    "z_score": {
+      "cpu": 35.355339059327385,
+      "rps": 35.355339059327385
+    },
+    "anomaly": {
+      "cpu": true,
+      "rps": true,
+      "any": true
+    }
+  }
+}
+GET /analyze?device_id=demo&cache=0 HTTP 200 X-Cache: bypass
+{"device_id": "demo", "revision": 52, "count": 50, "ready": true, "mean": {"cpu": 41.02, "rps": 410.2}, "stddev": {"cpu": 7.137198329877068, "rps": 71.37198329877067}, "forecast_next": {"cpu": 41.02, "rps": 410.2}}
+GET /analyze?device_id=demo&cache=1 HTTP 200 X-Cache: miss
+{"device_id": "demo", "revision": 52, "count": 50, "ready": true, "mean": {"cpu": 41.02, "rps": 410.2}, "stddev": {"cpu": 7.137198329877068, "rps": 71.37198329877067}, "forecast_next": {"cpu": 41.02, "rps": 410.2}}
+GET /analyze?device_id=demo&cache=1 HTTP 200 X-Cache: hit
+{"device_id": "demo", "revision": 52, "count": 50, "ready": true, "mean": {"cpu": 41.02, "rps": 410.2}, "stddev": {"cpu": 7.137198329877068, "rps": 71.37198329877067}, "forecast_next": {"cpu": 41.02, "rps": 410.2}}
+Invalid event: HTTP 400 {"error":"invalid JSON or timestamp"}
+
+Exit code: 0

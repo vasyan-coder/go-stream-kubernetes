@@ -1,0 +1,58 @@
+UTC: 2026-12-05T21:11:53+00:00
+$ work/bin/helm upgrade --install redis oci://registry-1.docker.io/bitnamicharts/redis --version 28.3.18 --namespace stream-lab -f outputs/go-stream-kubernetes/k8s/redis-values.yaml --wait --timeout 5m
+
+Release "redis" does not exist. Installing it now.
+Pulled: registry-1.docker.io/bitnamicharts/redis:28.3.18
+Digest: sha256:dd4d71394e9653a9b093cf50a81883addbca67bacdf69c4f37630eb9188ce97b
+I1206 00:11:55.895244   80139 warnings.go:110] "Warning: spec.SessionAffinity is ignored for headless services"
+NAME: redis
+LAST DEPLOYED: Sun Dec  6 00:11:55 2026
+NAMESPACE: stream-lab
+STATUS: deployed
+REVISION: 1
+TEST SUITE: None
+NOTES:
+CHART NAME: redis
+CHART VERSION: 28.3.18
+APP VERSION: 8.10.4
+
+⚠ WARNING: Since August 28th, 2025, only a limited subset of images/charts are available for free.
+    Subscribe to Bitnami Secure Images to receive continued support and security updates.
+    More info at https://bitnami.com and https://github.com/bitnami/containers/issues/83267
+
+** Please be patient while the chart is being deployed **
+
+Redis(R) can be accessed via port 6379 on the following DNS name from within your cluster:
+
+    redis-master.stream-lab.svc.cluster.local
+
+To connect to your Redis(R) server:
+
+1. Run a Redis(R) pod that you can use as a client:
+
+   kubectl run --namespace stream-lab redis-client --restart='Never'  --image registry-1.docker.io/bitnami/redis@sha256:13874a0f153d1c0b36e9ddd14dfdb4d9828cf5d0d9d62fc7c3ba659928dc3058 --command -- sleep infinity
+
+   Use the following command to attach to the pod:
+
+   kubectl exec --tty -i redis-client \
+   --namespace stream-lab -- bash
+
+2. Connect using the Redis(R) CLI:
+   redis-cli -h redis-master
+
+To connect to your database from outside the cluster execute the following commands:
+
+    kubectl port-forward --namespace stream-lab svc/redis-master 6379:6379 &
+    redis-cli -h 127.0.0.1 -p 6379
+WARNING: Rolling tag detected (bitnami/redis:latest), please note that it is strongly recommended to avoid using rolling tags in a production environment.
++info https://techdocs.broadcom.com/us/en/vmware-tanzu/bitnami-secure-images/bitnami-secure-images/services/bsi-doc/apps-tutorials-understand-rolling-tags-containers-index.html
+WARNING: Rolling tag detected (bitnami/redis-sentinel:latest), please note that it is strongly recommended to avoid using rolling tags in a production environment.
++info https://techdocs.broadcom.com/us/en/vmware-tanzu/bitnami-secure-images/bitnami-secure-images/services/bsi-doc/apps-tutorials-understand-rolling-tags-containers-index.html
+WARNING: Rolling tag detected (bitnami/redis-exporter:latest), please note that it is strongly recommended to avoid using rolling tags in a production environment.
++info https://techdocs.broadcom.com/us/en/vmware-tanzu/bitnami-secure-images/bitnami-secure-images/services/bsi-doc/apps-tutorials-understand-rolling-tags-containers-index.html
+WARNING: Rolling tag detected (bitnami/os-shell:latest), please note that it is strongly recommended to avoid using rolling tags in a production environment.
++info https://techdocs.broadcom.com/us/en/vmware-tanzu/bitnami-secure-images/bitnami-secure-images/services/bsi-doc/apps-tutorials-understand-rolling-tags-containers-index.html
+WARNING: Rolling tag detected (bitnami/os-shell:latest), please note that it is strongly recommended to avoid using rolling tags in a production environment.
++info https://techdocs.broadcom.com/us/en/vmware-tanzu/bitnami-secure-images/bitnami-secure-images/services/bsi-doc/apps-tutorials-understand-rolling-tags-containers-index.html
+
+Exit code: 0

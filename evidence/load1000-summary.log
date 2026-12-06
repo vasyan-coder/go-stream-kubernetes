@@ -1,0 +1,13 @@
+UTC: 2026-12-05T21:35:42+00:00
+$ python3 outputs/go-stream-kubernetes/tests/summarize.py work/stream/evidence/capacity1200.json
+
+Target: 1200 RPS; users: 200; duration: 60.008 s
+Requests: 70995; failures: 0
+Successful throughput: 1183.098 RPS
+Latency, ms: avg=19.726, p50=7, p95=85, p99=160
+Successful requests: 100.000%
+1 Hz probes: 60/60; availability: 100.000%
+UTC start: 2026-12-05T21:31:13.816678+00:00
+UTC end:   2026-12-05T21:32:13.823839+00:00
+
+Exit code: 0

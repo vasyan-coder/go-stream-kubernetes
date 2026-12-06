@@ -1,0 +1,378 @@
+[
+  {
+    "dashboard": "stream-scaling",
+    "panel": "Готовых реплик",
+    "expr": "kube_deployment_status_replicas_available{namespace=\"stream-lab\",deployment=\"go-stream-service\"}",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.829,
+        "5"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-scaling",
+    "panel": "HPA: желаемые реплики",
+    "expr": "kube_horizontalpodautoscaler_status_desired_replicas{namespace=\"stream-lab\",horizontalpodautoscaler=\"go-stream-service\"}",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.829,
+        "5"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-scaling",
+    "panel": "CPU относительно requests",
+    "expr": "100 * sum(rate(container_cpu_usage_seconds_total{namespace=\"stream-lab\",container=\"app\"}[1m])) / clamp_min(sum(kube_pod_container_resource_requests{namespace=\"stream-lab\",container=\"app\",resource=\"cpu\"}), 0.001)",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.83,
+        "12.836938039277717"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-scaling",
+    "panel": "Память приложения",
+    "expr": "sum(container_memory_working_set_bytes{namespace=\"stream-lab\",container=\"app\"})",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.828,
+        "66011136"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-scaling",
+    "panel": "Количество реплик",
+    "expr": "kube_deployment_status_replicas_available{namespace=\"stream-lab\",deployment=\"go-stream-service\"}",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.84,
+        "5"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-scaling",
+    "panel": "Количество реплик",
+    "expr": "kube_horizontalpodautoscaler_status_desired_replicas{namespace=\"stream-lab\",horizontalpodautoscaler=\"go-stream-service\"}",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.84,
+        "5"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-scaling",
+    "panel": "Количество реплик",
+    "expr": "kube_horizontalpodautoscaler_spec_min_replicas{namespace=\"stream-lab\",horizontalpodautoscaler=\"go-stream-service\"}",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.839,
+        "2"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-scaling",
+    "panel": "Количество реплик",
+    "expr": "kube_horizontalpodautoscaler_spec_max_replicas{namespace=\"stream-lab\",horizontalpodautoscaler=\"go-stream-service\"}",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.84,
+        "5"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-scaling",
+    "panel": "CPU и порог HPA",
+    "expr": "100 * sum(rate(container_cpu_usage_seconds_total{namespace=\"stream-lab\",container=\"app\"}[1m])) / clamp_min(sum(kube_pod_container_resource_requests{namespace=\"stream-lab\",container=\"app\",resource=\"cpu\"}), 0.001)",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.852,
+        "12.833242538617077"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-scaling",
+    "panel": "CPU и порог HPA",
+    "expr": "vector(70)",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.852,
+        "70"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-anomalies",
+    "panel": "События за минуту",
+    "expr": "sum(increase(stream_events_total{outcome=\"processed\"}[1m]))",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.853,
+        "4810.411416485723"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-anomalies",
+    "panel": "Аномалии за минуту",
+    "expr": "sum(increase(stream_anomalies_total{metric=\"any\"}[1m]))",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.853,
+        "309.92171067488914"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-anomalies",
+    "panel": "Доля аномалий",
+    "expr": "100 * sum(rate(stream_anomalies_total{metric=\"any\"}[1m])) / clamp_min(sum(rate(stream_events_total{outcome=\"processed\"}[1m])), 0.001)",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.86,
+        "6.4427277386869415"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-anomalies",
+    "panel": "Alertmanager: активный сигнал",
+    "expr": "max(ALERTS{alertname=\"StreamAnomalyBurst\",alertstate=\"firing\"}) or vector(0)",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.865,
+        "1"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-anomalies",
+    "panel": "Аномалии за скользящую минуту",
+    "expr": "sum by (metric) (increase(stream_anomalies_total[1m]))",
+    "status": "success",
+    "series": 3,
+    "value": [
+      [
+        1796505485.864,
+        "309.92171067488914"
+      ],
+      [
+        1796505485.864,
+        "309.92171067488914"
+      ],
+      [
+        1796505485.864,
+        "309.92171067488914"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-anomalies",
+    "panel": "Аномалии за скользящую минуту",
+    "expr": "vector(5)",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.865,
+        "5"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-anomalies",
+    "panel": "Очередь обработки и прогрев",
+    "expr": "sum(stream_queue_depth)",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.866,
+        "0"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-anomalies",
+    "panel": "Очередь обработки и прогрев",
+    "expr": "sum(increase(stream_warmup_events_total[1m]))",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.877,
+        "0"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-traffic",
+    "panel": "Принято событий / с",
+    "expr": "sum(rate(stream_http_requests_total{method=\"POST\",route=\"/metrics\",status=\"201\"}[1m]))",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.876,
+        "80.1735236080954"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-traffic",
+    "panel": "Задержка POST, p95",
+    "expr": "histogram_quantile(0.95, sum by (le) (rate(stream_http_request_duration_seconds_bucket{method=\"POST\",route=\"/metrics\"}[1m]))) * 1000",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.873,
+        "15.680349220167017"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-traffic",
+    "panel": "Ошибки HTTP",
+    "expr": "100 * (sum(rate(stream_http_requests_total{status=~\"4..|5..\"}[1m])) or vector(0)) / clamp_min(sum(rate(stream_http_requests_total[1m])), 0.001)",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.876,
+        "0"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-traffic",
+    "panel": "Попадания в кэш",
+    "expr": "100 * sum(rate(stream_cache_requests_total{result=\"hit\"}[1m])) / clamp_min(sum(rate(stream_cache_requests_total{result=~\"hit|miss\"}[1m])), 0.001)",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.878,
+        "0"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-traffic",
+    "panel": "HTTP throughput по маршрутам",
+    "expr": "sum by (method,route) (rate(stream_http_requests_total[1m]))",
+    "status": "success",
+    "series": 2,
+    "value": [
+      [
+        1796505485.883,
+        "0.14548532461444957"
+      ],
+      [
+        1796505485.883,
+        "80.1735236080954"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-traffic",
+    "panel": "Задержка POST /metrics",
+    "expr": "histogram_quantile(0.50, sum by (le) (rate(stream_http_request_duration_seconds_bucket{method=\"POST\",route=\"/metrics\"}[1m]))) * 1000",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.883,
+        "1.12387481547958"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-traffic",
+    "panel": "Задержка POST /metrics",
+    "expr": "histogram_quantile(0.95, sum by (le) (rate(stream_http_request_duration_seconds_bucket{method=\"POST\",route=\"/metrics\"}[1m]))) * 1000",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.884,
+        "15.680349220167017"
+      ]
+    ],
+    "error": null
+  },
+  {
+    "dashboard": "stream-traffic",
+    "panel": "Задержка POST /metrics",
+    "expr": "histogram_quantile(0.99, sum by (le) (rate(stream_http_request_duration_seconds_bucket{method=\"POST\",route=\"/metrics\"}[1m]))) * 1000",
+    "status": "success",
+    "series": 1,
+    "value": [
+      [
+        1796505485.883,
+        "70.32779464868813"
+      ]
+    ],
+    "error": null
+  }
+]

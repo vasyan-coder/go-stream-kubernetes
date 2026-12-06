@@ -1,0 +1,10 @@
+UTC: 2026-12-05T21:12:56+00:00
+$ work/stream/bin/kubectl --kubeconfig work/stream/kubeconfig apply -f outputs/go-stream-kubernetes/k8s/app.yaml
+
+configmap/go-stream-config created
+deployment.apps/go-stream-service created
+service/go-stream-service created
+horizontalpodautoscaler.autoscaling/go-stream-service created
+ingress.networking.k8s.io/go-stream-service created
+
+Exit code: 0

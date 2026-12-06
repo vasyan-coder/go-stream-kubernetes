@@ -1,0 +1,13 @@
+UTC: 2026-12-05T21:55:22+00:00
+$ python3 outputs/go-stream-kubernetes/tests/summarize_hpa.py work/stream/evidence/steady500verified-hpa.jsonl
+
+UTC                         Ready  Current  Desired  CPU utilization
+2026-12-05T21:46:55Z      2        2        2  2%
+2026-12-05T21:47:11Z      3        2        3  91%
+2026-12-05T21:47:22Z      3        3        4  131%
+2026-12-05T21:47:27Z      4        3        4  131%
+2026-12-05T21:47:38Z      4        4        5  147%
+2026-12-05T21:47:43Z      5        4        5  147%
+2026-12-05T21:47:54Z      5        5        5  115%
+
+Exit code: 0

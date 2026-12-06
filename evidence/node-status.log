@@ -1,0 +1,7 @@
+UTC: 2026-12-05T21:18:17+00:00
+$ work/stream/bin/kubectl get nodes -o wide
+
+NAME                                STATUS   ROLES           AGE     VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                         KERNEL-VERSION     CONTAINER-RUNTIME
+stream-lab-20261206-control-plane   Ready    control-plane   7m27s   v1.34.0   172.18.0.2    <none>        Debian GNU/Linux 12 (bookworm)   6.10.14-linuxkit   containerd://2.1.3
+
+Exit code: 0

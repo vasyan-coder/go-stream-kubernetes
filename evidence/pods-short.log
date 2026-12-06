@@ -1,0 +1,12 @@
+UTC: 2026-12-05T21:50:16+00:00
+$ kubectl -n stream-lab get pods
+
+NAME                                 READY   STATUS    RESTARTS   AGE
+go-stream-service-659dbb68f4-4xvzz   1/1     Running   0          3m59s
+go-stream-service-659dbb68f4-hzbwk   1/1     Running   0          2m55s
+go-stream-service-659dbb68f4-nn56v   1/1     Running   0          3m57s
+go-stream-service-659dbb68f4-vmhj6   1/1     Running   0          3m10s
+go-stream-service-659dbb68f4-xbcm8   1/1     Running   0          2m40s
+redis-master-7cffff78fc-9v8zf        1/1     Running   0          38m
+
+Exit code: 0

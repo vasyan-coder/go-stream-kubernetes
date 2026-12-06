@@ -1,0 +1,1821 @@
+{
+  "start_utc": "2026-12-05T21:47:06.914833+00:00",
+  "end_utc": "2026-12-05T21:52:06.918644+00:00",
+  "target_rps": 500.0,
+  "users": 200,
+  "duration_seconds": 300.0036299719977,
+  "warmup_seconds": 10,
+  "requests": 147906,
+  "failures": 0,
+  "rps": 493.0140345762,
+  "successful_rps": 493.0140345762,
+  "success_percent": 100.0,
+  "avg_ms": 15.652129022105546,
+  "p50_ms": 3,
+  "p95_ms": 41,
+  "p99_ms": 250,
+  "max_ms": 3395.591335000063,
+  "probe_success_percent": 99.33333333333333,
+  "probes": [
+    {
+      "second": 0,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 54.25208300221129
+    },
+    {
+      "second": 1,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.485583998961374
+    },
+    {
+      "second": 2,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.9762090016447473
+    },
+    {
+      "second": 3,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.731749999336898
+    },
+    {
+      "second": 4,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.508790999854682
+    },
+    {
+      "second": 5,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.821917001710972
+    },
+    {
+      "second": 6,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.9169580009474885
+    },
+    {
+      "second": 7,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.8467920021503232
+    },
+    {
+      "second": 8,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.4573339978815056
+    },
+    {
+      "second": 9,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.8511660020740237
+    },
+    {
+      "second": 10,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.09520899807103
+    },
+    {
+      "second": 11,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.9602499996835832
+    },
+    {
+      "second": 12,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.059083002677653
+    },
+    {
+      "second": 13,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.1779589988000225
+    },
+    {
+      "second": 14,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.3670830014452804
+    },
+    {
+      "second": 15,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.3012919993780088
+    },
+    {
+      "second": 16,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 23.850000001402805
+    },
+    {
+      "second": 17,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.8715000007650815
+    },
+    {
+      "second": 18,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.0857500021520536
+    },
+    {
+      "second": 19,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.6281659993401263
+    },
+    {
+      "second": 20,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 16.895207998459227
+    },
+    {
+      "second": 21,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 8.001166999747511
+    },
+    {
+      "second": 22,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 453.386249999312
+    },
+    {
+      "second": 23,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.264749997877516
+    },
+    {
+      "second": 24,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 15.574750002997462
+    },
+    {
+      "second": 25,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.401291000045603
+    },
+    {
+      "second": 26,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.681082999013597
+    },
+    {
+      "second": 27,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.4779589984973427
+    },
+    {
+      "second": 28,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.656666002119891
+    },
+    {
+      "second": 29,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.342665997683071
+    },
+    {
+      "second": 30,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.527167001971975
+    },
+    {
+      "second": 31,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.491749997716397
+    },
+    {
+      "second": 32,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.5655419995018747
+    },
+    {
+      "second": 33,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.69279200094752
+    },
+    {
+      "second": 34,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.906292000465328
+    },
+    {
+      "second": 35,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.2120409994386137
+    },
+    {
+      "second": 36,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.3913330005598255
+    },
+    {
+      "second": 37,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.2439159984060097
+    },
+    {
+      "second": 38,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 6.177458999445662
+    },
+    {
+      "second": 39,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.236542000900954
+    },
+    {
+      "second": 40,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.5645419993670657
+    },
+    {
+      "second": 41,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.8854580014012754
+    },
+    {
+      "second": 42,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.7343750007275958
+    },
+    {
+      "second": 43,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.8124999991850927
+    },
+    {
+      "second": 44,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.628667000157293
+    },
+    {
+      "second": 45,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.1185830011963844
+    },
+    {
+      "second": 46,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.1490830006077886
+    },
+    {
+      "second": 47,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.535583000484621
+    },
+    {
+      "second": 48,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.2583749998593703
+    },
+    {
+      "second": 49,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.7137500001117587
+    },
+    {
+      "second": 50,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.7129160005424637
+    },
+    {
+      "second": 51,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.186958001606399
+    },
+    {
+      "second": 52,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.6865420002432074
+    },
+    {
+      "second": 53,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.488082998752361
+    },
+    {
+      "second": 54,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.159541000262834
+    },
+    {
+      "second": 55,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.119332999631297
+    },
+    {
+      "second": 56,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.7040829991165083
+    },
+    {
+      "second": 57,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.2623750010097865
+    },
+    {
+      "second": 58,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.1015419988543727
+    },
+    {
+      "second": 59,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.8415829983714502
+    },
+    {
+      "second": 60,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.5933330000261776
+    },
+    {
+      "second": 61,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.4420420013484545
+    },
+    {
+      "second": 62,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.106124997633742
+    },
+    {
+      "second": 63,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.4574169985717162
+    },
+    {
+      "second": 64,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.026750000368338
+    },
+    {
+      "second": 65,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.078792000247631
+    },
+    {
+      "second": 66,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.9387920003500767
+    },
+    {
+      "second": 67,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.9681669982674066
+    },
+    {
+      "second": 68,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.72662500012666
+    },
+    {
+      "second": 69,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.8613749998621643
+    },
+    {
+      "second": 70,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.0064169984834734
+    },
+    {
+      "second": 71,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.010832999687409
+    },
+    {
+      "second": 72,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.36649999715155
+    },
+    {
+      "second": 73,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.70141700093518
+    },
+    {
+      "second": 74,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 8.458374999463558
+    },
+    {
+      "second": 75,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.116166000836529
+    },
+    {
+      "second": 76,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.192417000216665
+    },
+    {
+      "second": 77,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.611832999216858
+    },
+    {
+      "second": 78,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.65466699845274
+    },
+    {
+      "second": 79,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.8470420000085142
+    },
+    {
+      "second": 80,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.203791002102662
+    },
+    {
+      "second": 81,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.0004590007592924
+    },
+    {
+      "second": 82,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.13274999987334
+    },
+    {
+      "second": 83,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.6725000027217902
+    },
+    {
+      "second": 84,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.096500000334345
+    },
+    {
+      "second": 85,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.5844160011038184
+    },
+    {
+      "second": 86,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.276417002576636
+    },
+    {
+      "second": 87,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.993709000700619
+    },
+    {
+      "second": 88,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.689375000452856
+    },
+    {
+      "second": 89,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.986374998523388
+    },
+    {
+      "second": 90,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.9392920003156178
+    },
+    {
+      "second": 91,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.734375000523869
+    },
+    {
+      "second": 92,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.642583000124432
+    },
+    {
+      "second": 93,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.604375000373693
+    },
+    {
+      "second": 94,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 6.701250000332948
+    },
+    {
+      "second": 95,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.474124998319894
+    },
+    {
+      "second": 96,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.213583000411745
+    },
+    {
+      "second": 97,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.8406669987598434
+    },
+    {
+      "second": 98,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.257584001810756
+    },
+    {
+      "second": 99,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.1245419995684642
+    },
+    {
+      "second": 100,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.2605830017710105
+    },
+    {
+      "second": 101,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.1303340001613833
+    },
+    {
+      "second": 102,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.632707998302067
+    },
+    {
+      "second": 103,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.6225420008122455
+    },
+    {
+      "second": 104,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.223874999093823
+    },
+    {
+      "second": 105,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.073625001183245
+    },
+    {
+      "second": 106,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.8796669976145495
+    },
+    {
+      "second": 107,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.464583998924354
+    },
+    {
+      "second": 108,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.2653750020253938
+    },
+    {
+      "second": 109,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.133374997967621
+    },
+    {
+      "second": 110,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.2297079995041713
+    },
+    {
+      "second": 111,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.638042002217844
+    },
+    {
+      "second": 112,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.957959001127165
+    },
+    {
+      "second": 113,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.1815000002097804
+    },
+    {
+      "second": 114,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.84395800170023
+    },
+    {
+      "second": 115,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.336792000278365
+    },
+    {
+      "second": 116,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.9701669993519317
+    },
+    {
+      "second": 117,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.264874998625601
+    },
+    {
+      "second": 118,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.263125000055879
+    },
+    {
+      "second": 119,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.176667000341695
+    },
+    {
+      "second": 120,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.657083998201415
+    },
+    {
+      "second": 121,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.626042001589667
+    },
+    {
+      "second": 122,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.6432080014492385
+    },
+    {
+      "second": 123,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.978459000994917
+    },
+    {
+      "second": 124,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.124249997606967
+    },
+    {
+      "second": 125,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.9607920005219057
+    },
+    {
+      "second": 126,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.839749999518972
+    },
+    {
+      "second": 127,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.636875000258442
+    },
+    {
+      "second": 128,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.7385409996204544
+    },
+    {
+      "second": 129,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 389.6541249996517
+    },
+    {
+      "second": 130,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 23.11408300010953
+    },
+    {
+      "second": 131,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.854166000062833
+    },
+    {
+      "second": 132,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 7.493207998777507
+    },
+    {
+      "second": 133,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.164459002116928
+    },
+    {
+      "second": 134,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.4672500005399343
+    },
+    {
+      "second": 135,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.1609590003208723
+    },
+    {
+      "second": 136,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.0566249988623895
+    },
+    {
+      "second": 137,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.616457998054102
+    },
+    {
+      "second": 138,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.1709580002352595
+    },
+    {
+      "second": 139,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.594207999209175
+    },
+    {
+      "second": 140,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 9.624917001929134
+    },
+    {
+      "second": 141,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.909082999394741
+    },
+    {
+      "second": 142,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 13.096124999719905
+    },
+    {
+      "second": 143,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.228958998079179
+    },
+    {
+      "second": 144,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.029625001043314
+    },
+    {
+      "second": 145,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.410375000588829
+    },
+    {
+      "second": 146,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.396624997345498
+    },
+    {
+      "second": 147,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.3211669979209546
+    },
+    {
+      "second": 148,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.141290999337798
+    },
+    {
+      "second": 149,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.006624999921769
+    },
+    {
+      "second": 150,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.517499997949926
+    },
+    {
+      "second": 151,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.167832997860387
+    },
+    {
+      "second": 152,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.5386249983275775
+    },
+    {
+      "second": 153,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.120207998814294
+    },
+    {
+      "second": 154,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.313541001669364
+    },
+    {
+      "second": 155,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.471834002994001
+    },
+    {
+      "second": 156,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.2474580002599396
+    },
+    {
+      "second": 157,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.8894169988925569
+    },
+    {
+      "second": 158,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.8482090019679163
+    },
+    {
+      "second": 159,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.12074999944889
+    },
+    {
+      "second": 160,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.945874999772059
+    },
+    {
+      "second": 161,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.7660000012256205
+    },
+    {
+      "second": 162,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.2285419983963948
+    },
+    {
+      "second": 163,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.001041998184519
+    },
+    {
+      "second": 164,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.9071249991829973
+    },
+    {
+      "second": 165,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.8507910026528407
+    },
+    {
+      "second": 166,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.7447499996924307
+    },
+    {
+      "second": 167,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.5538330012059305
+    },
+    {
+      "second": 168,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.767500001937151
+    },
+    {
+      "second": 169,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.4375409995845985
+    },
+    {
+      "second": 170,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.942791001260048
+    },
+    {
+      "second": 171,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.6614999985904433
+    },
+    {
+      "second": 172,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.87262499841745
+    },
+    {
+      "second": 173,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.680083002516767
+    },
+    {
+      "second": 174,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.778250000119442
+    },
+    {
+      "second": 175,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.816374999587424
+    },
+    {
+      "second": 176,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.18595800147159
+    },
+    {
+      "second": 177,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.9740419995505363
+    },
+    {
+      "second": 178,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.067707999842241
+    },
+    {
+      "second": 179,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.360250000900123
+    },
+    {
+      "second": 180,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.4902499972085934
+    },
+    {
+      "second": 181,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.025040998385521
+    },
+    {
+      "second": 182,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.8013340015604626
+    },
+    {
+      "second": 183,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.78783299998031
+    },
+    {
+      "second": 184,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.5807500025839545
+    },
+    {
+      "second": 185,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.497000001516426
+    },
+    {
+      "second": 186,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.904916997271357
+    },
+    {
+      "second": 187,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 21.28483399792458
+    },
+    {
+      "second": 188,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.8477080013544764
+    },
+    {
+      "second": 189,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.5665420000441372
+    },
+    {
+      "second": 190,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.463542001758469
+    },
+    {
+      "second": 191,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.63758299863548
+    },
+    {
+      "second": 192,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.6734589994011912
+    },
+    {
+      "second": 193,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.327667000528891
+    },
+    {
+      "second": 194,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.388332999747945
+    },
+    {
+      "second": 195,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.2917079986655153
+    },
+    {
+      "second": 196,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.2272919997922145
+    },
+    {
+      "second": 197,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 6.634124998527113
+    },
+    {
+      "second": 198,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.57116700251936
+    },
+    {
+      "second": 199,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.224832998967031
+    },
+    {
+      "second": 200,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.346499998267973
+    },
+    {
+      "second": 201,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.020458000013605
+    },
+    {
+      "second": 202,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.7680419991374947
+    },
+    {
+      "second": 203,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.426957999181468
+    },
+    {
+      "second": 204,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.6480829983484
+    },
+    {
+      "second": 205,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.409041000850266
+    },
+    {
+      "second": 206,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.554791998089058
+    },
+    {
+      "second": 207,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.041959000460338
+    },
+    {
+      "second": 208,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.8140829999756534
+    },
+    {
+      "second": 209,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.6173330004676245
+    },
+    {
+      "second": 210,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.7251249994151294
+    },
+    {
+      "second": 211,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.820500001893379
+    },
+    {
+      "second": 212,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.214041997329332
+    },
+    {
+      "second": 213,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.443541001412086
+    },
+    {
+      "second": 214,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.499709000607254
+    },
+    {
+      "second": 215,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.2918750002863817
+    },
+    {
+      "second": 216,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.5058749999734573
+    },
+    {
+      "second": 217,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.362957999546779
+    },
+    {
+      "second": 218,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.673834002460353
+    },
+    {
+      "second": 219,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.5669169992615934
+    },
+    {
+      "second": 220,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.146499999478692
+    },
+    {
+      "second": 221,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.519499998219544
+    },
+    {
+      "second": 222,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.9554169996117707
+    },
+    {
+      "second": 223,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.82554200020968
+    },
+    {
+      "second": 224,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.6860420002776664
+    },
+    {
+      "second": 225,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.7088329991092905
+    },
+    {
+      "second": 226,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.888833001634339
+    },
+    {
+      "second": 227,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 270.35541700024623
+    },
+    {
+      "second": 228,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.641625000658678
+    },
+    {
+      "second": 229,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.7792500008654315
+    },
+    {
+      "second": 230,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.793208997900365
+    },
+    {
+      "second": 231,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.13854200107744
+    },
+    {
+      "second": 232,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.7582920008862857
+    },
+    {
+      "second": 233,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 8.689791000506375
+    },
+    {
+      "second": 234,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.927582998177968
+    },
+    {
+      "second": 235,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.787332999811042
+    },
+    {
+      "second": 236,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.9947500004491303
+    },
+    {
+      "second": 237,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.103999999642838
+    },
+    {
+      "second": 238,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.57262499872013
+    },
+    {
+      "second": 239,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 6.738167001458351
+    },
+    {
+      "second": 240,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 274.9688750009227
+    },
+    {
+      "second": 241,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.8993340021988843
+    },
+    {
+      "second": 242,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 146.84283399765263
+    },
+    {
+      "second": 243,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.6547920028388035
+    },
+    {
+      "second": 244,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 75.69320800030255
+    },
+    {
+      "second": 245,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.937667002901435
+    },
+    {
+      "second": 246,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.0444580006587785
+    },
+    {
+      "second": 247,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.208667000057176
+    },
+    {
+      "second": 248,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.6824999986274634
+    },
+    {
+      "second": 249,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.9921670029580127
+    },
+    {
+      "second": 250,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 44.86141699817381
+    },
+    {
+      "second": 251,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 7.068958999298047
+    },
+    {
+      "second": 252,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.6038750000006985
+    },
+    {
+      "second": 253,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.8284580000909045
+    },
+    {
+      "second": 254,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 6.617916998948203
+    },
+    {
+      "second": 255,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.9471250016067643
+    },
+    {
+      "second": 256,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.7907919975405093
+    },
+    {
+      "second": 257,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.6559170000837184
+    },
+    {
+      "second": 258,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 11.142458999529481
+    },
+    {
+      "second": 259,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 1.8985420028911904
+    },
+    {
+      "second": 260,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.2717499998398125
+    },
+    {
+      "second": 261,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.197833000740502
+    },
+    {
+      "second": 262,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.143083999020746
+    },
+    {
+      "second": 263,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.8882080005132593
+    },
+    {
+      "second": 264,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.318291001050966
+    },
+    {
+      "second": 265,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 15.518250002060086
+    },
+    {
+      "second": 266,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 7.355541998549597
+    },
+    {
+      "second": 267,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.2619170013058465
+    },
+    {
+      "second": 268,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.194417000282556
+    },
+    {
+      "second": 269,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.6990419974026736
+    },
+    {
+      "second": 270,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 321.9353750027949
+    },
+    {
+      "second": 271,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.6682920001330785
+    },
+    {
+      "second": 272,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.649375001259614
+    },
+    {
+      "second": 273,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.555957998993108
+    },
+    {
+      "second": 274,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.41391699880478
+    },
+    {
+      "second": 275,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 321.97325000015553
+    },
+    {
+      "second": 276,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 54.38754200076801
+    },
+    {
+      "second": 277,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 8.382583000638988
+    },
+    {
+      "second": 278,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 7.364166001934791
+    },
+    {
+      "second": 279,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.4968750003608875
+    },
+    {
+      "second": 280,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 12.98129199858522
+    },
+    {
+      "second": 281,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.645333999680588
+    },
+    {
+      "second": 282,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.4789169985742774
+    },
+    {
+      "second": 283,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.176082999038044
+    },
+    {
+      "second": 284,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 6.1799159993825015
+    },
+    {
+      "second": 285,
+      "ok": false,
+      "error": "HTTPConnectionPool(host='stream-lab-20261206-control-plane', port=80): Read timed out. (read timeout=1)",
+      "latency_ms": 2141.333625997504
+    },
+    {
+      "second": 286,
+      "ok": false,
+      "status": 200,
+      "latency_ms": 1129.5116669971321
+    },
+    {
+      "second": 287,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 41.90924999784329
+    },
+    {
+      "second": 288,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 7.004791998042492
+    },
+    {
+      "second": 289,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.8450419997388963
+    },
+    {
+      "second": 290,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5.261832997348392
+    },
+    {
+      "second": 291,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.891333002888132
+    },
+    {
+      "second": 292,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.550333000224782
+    },
+    {
+      "second": 293,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.5992500013671815
+    },
+    {
+      "second": 294,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.157333998591639
+    },
+    {
+      "second": 295,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.3935829995025415
+    },
+    {
+      "second": 296,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 3.390958001546096
+    },
+    {
+      "second": 297,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.7609579992713407
+    },
+    {
+      "second": 298,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 4.331457999796839
+    },
+    {
+      "second": 299,
+      "ok": true,
+      "status": 200,
+      "latency_ms": 2.3498750015278347
+    }
+  ]
+}

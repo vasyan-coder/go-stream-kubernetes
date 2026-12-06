@@ -1,0 +1,25 @@
+UTC: 2026-12-05T21:16:09+00:00
+$ work/stream/bin/kubectl -n stream-lab get deployment,pods,svc,ingress,hpa -o wide
+
+NAME                                READY   UP-TO-DATE   AVAILABLE   AGE     CONTAINERS   IMAGES                                                                                                       SELECTOR
+deployment.apps/go-stream-service   2/2     2            2           3m13s   app          go-stream-service:1.0.0                                                                                      app=go-stream-service
+deployment.apps/redis-master        1/1     1            1           4m14s   redis        registry-1.docker.io/bitnami/redis@sha256:13874a0f153d1c0b36e9ddd14dfdb4d9828cf5d0d9d62fc7c3ba659928dc3058   app.kubernetes.io/component=master,app.kubernetes.io/instance=redis,app.kubernetes.io/name=redis
+
+NAME                                     READY   STATUS    RESTARTS   AGE     IP            NODE                                NOMINATED NODE   READINESS GATES
+pod/go-stream-service-68844bff48-cxhdm   1/1     Running   0          3m13s   10.244.0.12   stream-lab-20261206-control-plane   <none>           <none>
+pod/go-stream-service-68844bff48-k4vcv   1/1     Running   0          3m13s   10.244.0.13   stream-lab-20261206-control-plane   <none>           <none>
+pod/redis-master-7cffff78fc-9v8zf        1/1     Running   0          4m14s   10.244.0.11   stream-lab-20261206-control-plane   <none>           <none>
+
+NAME                        TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE     SELECTOR
+service/go-stream-service   ClusterIP   10.96.100.187   <none>        8080/TCP   3m13s   app=go-stream-service
+service/redis               ClusterIP   10.96.146.97    <none>        6379/TCP   21s     app.kubernetes.io/component=master,app.kubernetes.io/instance=redis,app.kubernetes.io/name=redis
+service/redis-headless      ClusterIP   None            <none>        6379/TCP   4m14s   app.kubernetes.io/instance=redis,app.kubernetes.io/name=redis
+service/redis-master        ClusterIP   10.96.123.187   <none>        6379/TCP   4m14s   app.kubernetes.io/component=master,app.kubernetes.io/instance=redis,app.kubernetes.io/name=redis
+
+NAME                                          CLASS   HOSTS   ADDRESS        PORTS   AGE
+ingress.networking.k8s.io/go-stream-service   nginx   *       10.96.53.152   80      3m13s
+
+NAME                                                    REFERENCE                      TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/go-stream-service   Deployment/go-stream-service   cpu: <unknown>/70%   2         5         2          3m13s
+
+Exit code: 0

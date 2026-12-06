@@ -1,0 +1,50 @@
+{
+  "status": "success",
+  "data": {
+    "groups": [
+      {
+        "name": "stream-anomalies",
+        "file": "/etc/config/alerting_rules.yml",
+        "rules": [
+          {
+            "state": "firing",
+            "name": "StreamAnomalyBurst",
+            "query": "sum(increase(stream_anomalies_total{metric=\"any\"}[1m])) > 5",
+            "duration": 10,
+            "keepFiringFor": 0,
+            "labels": {
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "Сумма аномалий CPU или RPS за последнюю минуту превышает 5.",
+              "summary": "Более пяти аномальных событий за минуту"
+            },
+            "alerts": [
+              {
+                "labels": {
+                  "alertname": "StreamAnomalyBurst",
+                  "severity": "warning"
+                },
+                "annotations": {
+                  "description": "Сумма аномалий CPU или RPS за последнюю минуту превышает 5.",
+                  "summary": "Более пяти аномальных событий за минуту"
+                },
+                "state": "firing",
+                "activeAt": "2026-12-05T21:16:21.136808293Z",
+                "value": "1.4619505147243197e+02"
+              }
+            ],
+            "health": "ok",
+            "evaluationTime": 0.01344975,
+            "lastEvaluation": "2026-12-05T21:18:11.13821243Z",
+            "type": "alerting"
+          }
+        ],
+        "interval": 5,
+        "limit": 0,
+        "evaluationTime": 0.013708167,
+        "lastEvaluation": "2026-12-05T21:18:11.137992972Z"
+      }
+    ]
+  }
+}

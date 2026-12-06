@@ -1,0 +1,10 @@
+UTC: 2026-12-05T21:18:16+00:00
+$ work/bin/helm list -A
+
+NAME         	NAMESPACE    	REVISION	UPDATED                             	STATUS  	CHART               	APP VERSION
+grafana      	monitoring   	1       	2026-12-06 00:11:54.478527 +0300 MSK	deployed	grafana-14.7.1      	13.3.2     
+ingress-nginx	ingress-nginx	1       	2026-12-06 00:11:54.415917 +0300 MSK	deployed	ingress-nginx-4.15.1	1.15.1     
+prometheus   	monitoring   	1       	2026-12-06 00:11:54.816382 +0300 MSK	deployed	prometheus-31.0.2   	v3.16.0    
+redis        	stream-lab   	1       	2026-12-06 00:11:55.684831 +0300 MSK	deployed	redis-28.3.18       	8.10.4     
+
+Exit code: 0

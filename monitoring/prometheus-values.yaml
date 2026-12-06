@@ -1,0 +1,105 @@
+server:
+  global:
+    scrape_interval: 5s
+    scrape_timeout: 4s
+    evaluation_interval: 5s
+  persistentVolume:
+    enabled: false
+  retention: 2d
+  resources:
+    requests:
+      cpu: 150m
+      memory: 256Mi
+    limits:
+      cpu: "1"
+      memory: 768Mi
+configmapReload:
+  prometheus:
+    resources:
+      requests: {cpu: 10m, memory: 24Mi}
+      limits: {cpu: 100m, memory: 64Mi}
+scrapeConfigs:
+  kubernetes-api-servers:
+    enabled: false
+  kubernetes-nodes:
+    enabled: false
+  kubernetes-nodes-cadvisor:
+    enabled: true
+    scrape_interval: 10s
+  kubernetes-service-endpoints:
+    enabled: false
+  kubernetes-service-endpoints-slow:
+    enabled: false
+  kubernetes-services:
+    enabled: false
+  kubernetes-pods:
+    enabled: false
+  kubernetes-pods-slow:
+    enabled: false
+  prometheus-pushgateway:
+    enabled: false
+  stream-service:
+    job_name: stream-service
+    kubernetes_sd_configs:
+      - role: pod
+        namespaces:
+          names: [stream-lab]
+    relabel_configs:
+      - source_labels: [__meta_kubernetes_pod_label_app]
+        action: keep
+        regex: go-stream-service
+      - source_labels: [__meta_kubernetes_pod_container_port_name]
+        action: keep
+        regex: http
+      - source_labels: [__meta_kubernetes_pod_phase]
+        action: keep
+        regex: Running
+      - source_labels: [__meta_kubernetes_namespace]
+        target_label: namespace
+      - source_labels: [__meta_kubernetes_pod_name]
+        target_label: pod
+  kube-state-metrics:
+    job_name: kube-state-metrics
+    static_configs:
+      - targets: [prometheus-kube-state-metrics.monitoring.svc:8080]
+serverFiles:
+  alerting_rules.yml:
+    groups:
+      - name: stream-anomalies
+        interval: 5s
+        rules:
+          - alert: StreamAnomalyBurst
+            expr: sum(increase(stream_anomalies_total{metric="any"}[1m])) > 5
+            for: 10s
+            labels:
+              severity: warning
+            annotations:
+              summary: "Более пяти аномальных событий за минуту"
+              description: "Сумма аномалий CPU или RPS за последнюю минуту превышает 5."
+alertmanager:
+  enabled: true
+  persistence:
+    enabled: false
+  resources:
+    requests: {cpu: 20m, memory: 32Mi}
+    limits: {cpu: 200m, memory: 96Mi}
+  config:
+    global:
+      resolve_timeout: 1m
+    route:
+      receiver: local-lab
+      group_by: [alertname]
+      group_wait: 5s
+      group_interval: 10s
+      repeat_interval: 1h
+    receivers:
+      - name: local-lab
+kube-state-metrics:
+  enabled: true
+  resources:
+    requests: {cpu: 20m, memory: 32Mi}
+    limits: {cpu: 200m, memory: 128Mi}
+prometheus-node-exporter:
+  enabled: false
+prometheus-pushgateway:
+  enabled: false

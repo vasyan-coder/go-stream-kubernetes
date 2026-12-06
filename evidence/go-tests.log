@@ -1,0 +1,9 @@
++ go test -race -count=1 ./...
+ok  	go-stream-kubernetes/cmd/evaluate	1.453s
+?   	go-stream-kubernetes/cmd/service	[no test files]
+ok  	go-stream-kubernetes/internal/analytics	1.137s
+ok  	go-stream-kubernetes/internal/server	1.791s
+ok  	go-stream-kubernetes/internal/store	1.807s
+?   	go-stream-kubernetes/internal/telemetry	[no test files]
++ go vet ./...
++ go build -o ../../work/go-stream/stream-service ./cmd/service
